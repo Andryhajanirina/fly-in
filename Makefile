@@ -8,6 +8,9 @@ install:
 	$(PYTHON) -m pip install --upgrade pip
 	$(PYTHON) -m pip install pytest flake8 mypy
 
+uninstall:
+	$(PYTHON) -m pip uninstall pytest flake8 mypy -y
+
 run:
 	PYTHONPATH=src $(PYTHON) -m fly_in
 
